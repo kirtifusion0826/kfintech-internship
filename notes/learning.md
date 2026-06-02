@@ -3,4 +3,4 @@ My top 5 learnings:
 2. Linux commands
 3. File management
 4. Branching
-5. Merging
+5. MergingFinal update for PR
